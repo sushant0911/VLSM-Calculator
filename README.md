@@ -1,108 +1,172 @@
 # VLSM Calculator
-A professional tool for calculating Variable Length Subnet Masks (VLSM) for network engineers and students.
 
----
+A modern, user-friendly web application for calculating Variable Length Subnet Masking (VLSM) for network engineering and subnet planning.
 
-![Laptop View of Home Page](github-asset/laptop-view.PNG)
+![VLSM Calculator](src/pages/images/vlsm.png)
 
----
+## 🚀 Features
 
-## Features
+- **VLSM Calculation**: Automatically calculate optimal subnet masks for multiple networks with different host requirements
+- **Real-time Validation**: Input validation for IP addresses and host counts
+- **Interactive UI**: Modern, responsive interface with smooth animations
+- **Network Capacity Checking**: Ensures the base network can accommodate all subnet requirements
+- **Export Results**: Copy subnet information to clipboard for easy sharing
+- **Sorting Options**: Sort networks by host count (ascending/descending)
+- **Toast Notifications**: User-friendly feedback for actions and errors
 
-- Calculate subnet masks, network ranges, and CIDR notation
-- Support for multiple network requirements in a single calculation
-- Detailed results including network address, broadcast address, and usable host range
-- Responsive design that works on desktop and mobile devices
-- Progressive Web App (PWA) support for offline use
+## 🛠️ Technology Stack
 
----
+- **Frontend**: React 19.1.0
+- **Styling**: CSS3 with custom animations
+- **Icons**: React Icons (Feather icons)
+- **Animations**: Framer Motion
+- **Notifications**: React Toastify
+- **Routing**: React Router DOM
 
-![View of Home Page](github-asset/home-tab.png)
+## 📦 Installation
 
----
+### Prerequisites
 
-## Technologies Used
+- Node.js (version 14 or higher)
+- npm or yarn package manager
 
-- React.js
-- Framer Motion (for animations)
-- CSS3 (flexbox and grid layout)
-- IP calculation utilities
+### Setup Instructions
 
----
-
-![View of VLSM Page](github-asset/vlsm-tab.png)
-
----
-
-## Installation
-
-1. Clone the repository:
+1. **Clone the repository**
    ```bash
-   git clone https://github.com/AbdulAHAD968/VLSM-Calculator.git
+   git clone <repository-url>
+   cd CIDR
    ```
-2. Install dependencies:
+
+2. **Install dependencies**
    ```bash
-   cd vlsm-calculator
    npm install
-   Run the development server:
+   ```
+
+3. **Start the development server**
+   ```bash
    npm start
    ```
-3. Open http://localhost:3000 to view in browser.
 
-4. Building for Production
-   To create an optimized production build:
+4. **Open your browser**
+   Navigate to `http://localhost:3000` to view the application
+
+## 🎯 Usage
+
+### Basic VLSM Calculation
+
+1. **Enter Base Network Information**:
+   - Input the starting IP address (default: 192.168.1.0)
+   - Select the CIDR notation (default: /24)
+
+2. **Add Network Requirements**:
+   - Specify the number of networks needed
+   - For each network, enter:
+     - Network name (auto-generated as Network A, B, C, etc.)
+     - Number of hosts required
+
+3. **Calculate Results**:
+   - Click "Calculate VLSM" to generate subnet information
+   - View detailed results including:
+     - Network address
+     - Subnet mask
+     - Broadcast address
+     - First and last usable host addresses
+     - Total hosts per subnet
+
+### Advanced Features
+
+- **Sort Networks**: Toggle between ascending and descending order by host count
+- **Copy Results**: Use the copy button to export subnet information
+- **Validation**: Real-time validation ensures valid IP addresses and host counts
+- **Capacity Checking**: Automatic verification that the base network can accommodate all requirements
+
+## 📁 Project Structure
+
+```
+CIDR/
+├── public/
+│   ├── index.html
+│   ├── manifest.json
+│   └── robots.txt
+├── src/
+│   ├── components/
+│   │   ├── VLSMCalculator.jsx    # Main calculator component
+│   │   ├── ResultsCard.jsx       # Results display component
+│   │   └── Header.jsx            # Header component
+│   ├── utils/
+│   │   └── ipCalculator.js       # Core VLSM calculation logic
+│   ├── styles/
+│   │   ├── main.css              # Global styles
+│   │   ├── VLSMCalculator.css    # Calculator-specific styles
+│   │   └── ResultsCard.css       # Results card styles
+│   ├── pages/
+│   │   └── images/               # Project screenshots
+│   └── App.js                    # Main application component
+├── package.json
+└── README.md
+```
+
+## 🔧 Available Scripts
+
+- `npm start` - Runs the app in development mode
+- `npm run build` - Builds the app for production
+- `npm test` - Launches the test runner
+- `npm run eject` - Ejects from Create React App (one-way operation)
+
+## 🌐 Deployment
+
+The application is designed to be easily deployable to various platforms:
+
+### Vercel (Recommended)
 ```bash
 npm run build
+# Deploy the build folder to Vercel
 ```
-This will create a build folder with all static files ready for deployment.
 
----
-
-# Usage
-
-1. Enter the base IP address and CIDR notation
-2. Specify your network requirements (name and number of hosts needed)
-3. Click "Calculate" to generate the VLSM results
-4. View detailed subnet information for each network
-
----
-
-# Project Structure
+### Netlify
 ```bash
-/src
-  /components      # React components
-  /utils           # Utility functions and calculators
-  /styles          # CSS stylesheets
-/public            # Static files and assets
+npm run build
+# Deploy the build folder to Netlify
 ```
 
+### GitHub Pages
+```bash
+npm run build
+# Deploy the build folder to GitHub Pages
+```
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📝 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 👨‍💻 Author
+
+**Abdul Ahad**
+
+## 🙏 Acknowledgments
+
+- React team for the amazing framework
+- Framer Motion for smooth animations
+- React Icons for the beautiful icon set
+- The networking community for feedback and suggestions
+
+## 📞 Support
+
+If you encounter any issues or have questions, please:
+
+1. Check the existing issues in the repository
+2. Create a new issue with detailed information
+3. Include screenshots if applicable
+
 ---
 
-# Contributing
-- [x] Contributions are welcome. Please follow these guidelines:
-- [ ] Fork the repository
-- [ ] Create a new branch for your feature
-- [ ] Submit a pull request with a clear description of changes
-
----
-
-# License
-This project is licensed under the MIT License - see the LICENSE file for details.
-
----
-
-# Acknowledgments
-- [x] Inspired by networking courses and certification materials
-- [x] Built with modern web development best practices
-
-# Mobile View
-
----
-
-![Mobile View](github-asset/mobile-view.PNG)
-
----
-
-![View of SUBNET Page](github-asset/subnet-tab.png)
-
----
+**Happy Networking! 🌐**
